@@ -45,8 +45,8 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 
-/* Navigation bar: the one place liquid glass lives in the web UI. */
-header{position:sticky;top:0;z-index:4;min-height:44px;padding:8px max(16px,calc((100vw - 900px)/2));background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:.5px solid var(--separator);display:flex;align-items:center;gap:12px}
+/* Navigation bar: opaque. Liquid glass is reserved for the native floating dock. */
+header{position:sticky;top:0;z-index:4;min-height:44px;padding:8px max(16px,calc((100vw - 900px)/2));background:var(--surface);border-bottom:.5px solid var(--separator);display:flex;align-items:center;gap:12px}
 header b.t{font-size:17px;font-weight:600;letter-spacing:-.4px}
 header b.t i{font-style:normal;color:var(--label-2);font-weight:400}
 header span{color:var(--label-2);font-size:13px;flex:1}
@@ -54,8 +54,8 @@ header button{background:var(--fill);color:var(--accent);border:0;border-radius:
 #ban{display:none;background:var(--surface);border-bottom:.5px solid var(--separator);padding:12px max(16px,calc((100vw - 900px)/2));font-size:15px;color:var(--label)}
 #ban button{margin-left:8px;background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--r-control);padding:7px 14px;font-weight:600}
 
-/* Tab bar. */
-nav{position:sticky;top:61px;z-index:3;display:flex;gap:4px;padding:6px max(10px,calc((100vw - 900px)/2));background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:.5px solid var(--separator);overflow-x:auto}
+/* Tab bar: opaque. */
+nav{position:sticky;top:61px;z-index:3;display:flex;gap:4px;padding:6px max(10px,calc((100vw - 900px)/2));background:var(--surface);border-bottom:.5px solid var(--separator);overflow-x:auto}
 nav button{flex:1;min-width:72px;min-height:44px;padding:6px 8px;background:transparent;border:0;border-radius:var(--r-control);color:var(--label-2);font-size:11px;font-weight:500;white-space:nowrap;display:flex;flex-direction:column;align-items:center;gap:2px}
 nav button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:var(--accent)}
